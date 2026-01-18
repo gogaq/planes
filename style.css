@@ -1,0 +1,31 @@
+.lorem {
+  color: crimson;
+  display: flex;
+  justify-content: center;
+}
+.c2 {
+  color: purple;
+  display: flex;
+  justify-content: left;
+}
+
+.images {
+  border: 5px double green;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.airplane {
+  height: 25px;
+  width: 25px;
+  border-radius: 100%;
+}
+
+.lorem1 {
+  background-color: darkred;
+  display: flex;
+  justify-content: center;
+}
